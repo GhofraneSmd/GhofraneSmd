@@ -1,6 +1,6 @@
 ## Hi, I'm Ghofrane
 
-Embedded systems and computer vision engineer, currently at TU Chemnitz, Germany. I build software that runs close to the hardware, from STM32 firmware to real-time driver-monitoring systems.
+Automotive and aeronautical engineer, currently doing my M.Sc. at TU Chemnitz, Germany. I work on embedded systems, robotics and intelligent vehicles, from STM32 firmware to real-time driver-monitoring systems.
 
 ### Projects
 - **[DriveGuard ADAS](https://github.com/GhofraneSmd/driveguard-adas)**: real-time drowsiness and distraction detection (MediaPipe, OpenCV) coupled with adaptive cruise control and an automatic safe stop.
